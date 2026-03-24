@@ -1,0 +1,782 @@
+10Planet Token Economics & Attribution System Explained
+
+Comprehensive guide to 10Planet's three-token system (10COIN, Cores, Gems) and Proof of Contribution attribution mechanism. Learn how value flows through the AI economy.
+
+
+
+10Planet Team
+
+10Planet Team
+
+Building the future of AI attribution and fair value distribution
+
+October 23, 2024
+
+9 min read
+
+10Planet Token Economics & Attribution System Explained
+
+10Planet Token Economics & Attribution System Explained
+
+📚 Series: Understanding 10Planet | Part 4 of 5
+
+
+
+Understanding how value flows through the 10Planet ecosystem requires exploring two interconnected systems: the Attribution System that tracks and verifies contributions, and the Token Economics that translate those contributions into tangible value.
+
+
+
+In this comprehensive guide, we'll explore:
+
+
+
+How Proof of Contribution works technically
+
+The three-token system (10COIN, Cores, Gems)
+
+How attribution data flows through the blockchain
+
+How rewards are calculated and distributed
+
+The economic mechanisms that ensure sustainability
+
+The Attribution System
+
+How Proof of Contribution Works Technically
+
+At the heart of 10Planet's innovation is the Proof of Contribution system—a technical framework that converts subjective "value creation" into objective, verifiable on-chain records.
+
+
+
+Technical Architecture
+
+
+
+The Proof of Contribution process follows this flow:
+
+
+
+Contribution Event → Attribution Module → Proof Generation →
+
+Blockchain Storage → Reward Calculation → Distribution
+
+Each step involves sophisticated technical mechanisms:
+
+
+
+1. Contribution Event When a user interacts with an AI system built on 10Planet:
+
+
+
+The application captures the interaction details
+
+The system identifies the contribution type (training, feedback, creation, etc.)
+
+Initial value assessment occurs at the application layer
+
+Event data is prepared for attribution processing
+
+2. Attribution Module Processing The attribution module processes the event:
+
+
+
+Validates the authenticity of the contribution
+
+Cross-references with historical contribution data
+
+Applies quality assessment algorithms
+
+Calculates preliminary value metrics
+
+3. Proof Generation The system generates cryptographic proof of the contribution:
+
+
+
+Creates a unique contribution identifier
+
+Generates merkle proofs linking to related contributions
+
+Produces digital signatures from validators
+
+Bundles metadata (timestamp, context, value assessment)
+
+4. Blockchain Storage The contribution record is stored immutably:
+
+
+
+Added to the contribution matrix
+
+Linked to the contributor's attribution history
+
+Connected to the specific AI system
+
+Permanently recorded on-chain
+
+5. Reward Calculation When revenue is generated, the system calculates rewards:
+
+
+
+Aggregates all contributions to the AI system
+
+Applies time-weighting and quality multipliers
+
+Calculates each contributor's proportional share
+
+Determines reward amounts in tokens
+
+6. Distribution Rewards flow automatically to contributors:
+
+
+
+Smart contracts execute distribution
+
+Tokens transferred to contributor wallets
+
+Transaction recorded on blockchain
+
+Contributors can claim or delegate rewards
+
+Data Structures
+
+
+
+The system uses multi-dimensional data structures to capture contribution complexity:
+
+
+
+struct Contribution {
+
+    address contributor;
+
+    bytes32 aiSystemId;
+
+    ContributionType contributionType;
+
+    uint256 value;
+
+    uint256 timestamp;
+
+    bytes32[] proofs;
+
+    address[] validators;
+
+    DisputeStatus disputeStatus;
+
+    bool rewardsClaimed;
+
+}
+
+Verification Process
+
+
+
+Multiple verification layers ensure attribution accuracy:
+
+
+
+1. Cryptographic Verification
+
+
+
+Digital signatures prove contribution authenticity
+
+Merkle proofs link related contributions
+
+Hash functions ensure data integrity
+
+Public key cryptography verifies identity
+
+2. Consensus Verification
+
+
+
+Network validators confirm contribution validity
+
+Multiple independent validators cross-check
+
+Byzantine fault tolerance prevents manipulation
+
+Stake-based economic security
+
+3. Economic Verification
+
+
+
+Validators stake tokens to participate
+
+Slashing penalties for false validations
+
+Economic incentives align with accurate attribution
+
+Market-based value discovery
+
+This multi-layered approach ensures that Proof of Contribution records are accurate, trustworthy, and economically viable.
+
+
+
+Real-Time Attribution Processing
+
+10Planet processes attribution events in real-time while maintaining blockchain security—a significant technical challenge.
+
+
+
+Technical Pipeline
+
+
+
+1. Event Buffering
+
+
+
+High-speed buffers collect attribution events
+
+In-memory processing for minimal latency
+
+Batch similar events for efficiency
+
+Priority queuing for high-value contributions
+
+2. Batch Processing
+
+
+
+Group related events for atomic processing
+
+Optimize gas costs through batching
+
+Maintain event ordering within batches
+
+Enable parallel validation
+
+3. Parallel Validation
+
+
+
+Multiple validators process different batches
+
+Consensus on batch validity
+
+Parallel execution for throughput
+
+Fault tolerance through redundancy
+
+4. Real-time Updates
+
+
+
+Push attribution updates to applications immediately
+
+WebSocket connections for live data
+
+Minimal latency (< 1 second)
+
+Eventual consistency guarantees
+
+This real-time processing capability means contributors see their attributions recorded almost instantly, while maintaining the security and immutability of blockchain storage.
+
+
+
+Token Economics Overview
+
+10Planet uses a three-token system, each serving a specific purpose in the AI economy:
+
+
+
+10COIN: Primary currency for transactions and rewards
+
+Cores: Reserve currency backing the ecosystem
+
+Gems: AI agent-specific attribution NFTs
+
+Understanding how these tokens interact is key to understanding 10Planet's economic model.
+
+
+
+10COIN: Primary Currency Mechanics
+
+10COIN serves as the foundational currency of the 10Planet ecosystem, with emissions directly tied to proven value creation in AI economies.
+
+
+
+Technical Specifications
+
+
+
+Token Standard: Enhanced ERC-20 with attribution extensions
+
+Network: 10Planet mainnet (bridgeable to other chains)
+
+Total Supply: Dynamic, based on ecosystem value creation
+
+Emission Algorithm: Mathematical formula linking contributions to token creation
+
+Distribution Logic: Automated smart contracts handle reward distribution
+
+Emission Formula (Simplified)
+
+
+
+newTokens = f(
+
+    provenContributions,
+
+    marketValue,
+
+    timeDecay,
+
+    stakingWeight,
+
+    ecosystemGrowth
+
+)
+
+Key Principle: Positive-Sum Issuance
+
+
+
+10COIN operates on a critical constraint:
+
+
+
+Value Created Per New Token > Dilution Effect Per New Token
+
+This means tokens are only issued when mathematical proof demonstrates that the value created exceeds the dilutive effect on existing token holders—ensuring a positive-sum economy.
+
+
+
+Technical Features
+
+
+
+Attribution Metadata Each 10COIN token transfer can include contribution context:
+
+
+
+transfer(address to, uint256 amount, bytes memory attributionData)
+
+Reward Automation Smart contracts automatically distribute earnings:
+
+
+
+No manual claims required
+
+Real-time distribution as revenue flows
+
+Proportional to proven contributions
+
+Transparent on-chain records
+
+Cross-chain Support Transfer 10COIN across different blockchain networks:
+
+
+
+Bridge to Ethereum for DeFi access
+
+Use on Polygon for low fees
+
+Transfer via IBC to Cosmos ecosystem
+
+Maintain attribution records across chains
+
+Governance Rights Token holders vote on protocol parameters:
+
+
+
+Emission rate adjustments
+
+Attribution algorithm updates
+
+Ecosystem fund allocation
+
+Protocol upgrades and changes
+
+Cores: Reserve Currency Function
+
+Cores act as the reserve currency that stabilizes the entire 10Planet economy, similar to how central banks use reserve currencies.
+
+
+
+Technical Architecture
+
+
+
+Governance-Controlled Supply
+
+
+
+10COIN stakers vote on Cores emissions
+
+Requires mathematical proof of value backing
+
+Governance proposals for new emissions
+
+Emergency controls during crisis events
+
+Attribution Backing Each Core represents verified contribution value:
+
+
+
+Core Value = f(
+
+    totalContributions,
+
+    ecosystemTVL,
+
+    governanceDecisions,
+
+    stakeholderConsensus
+
+)
+
+Reserve Mechanics
+
+
+
+The mathematical relationship between Cores and the ecosystem:
+
+
+
+Reserve Ratio = Total Core Value / Total Ecosystem Value
+
+Target Ratio = Governance-defined parameter (e.g., 20%)
+
+When the reserve ratio falls below target, governance can:
+
+
+
+Increase Core emissions
+
+Adjust value backing requirements
+
+Implement stabilization mechanisms
+
+Modify economic parameters
+
+Implementation Details
+
+
+
+Minting Process
+
+
+
+Governance proposal submitted
+
+Mathematical proof of value backing provided
+
+Community votes on proposal
+
+If approved, Cores minted algorithmically
+
+Distribution according to governance decision
+
+Burning Mechanisms Automatic burns to maintain economic balance:
+
+
+
+Core burning to create Gem NFTs
+
+Deflationary pressure during high supply
+
+Value accrual to remaining Cores
+
+Economic equilibrium maintenance
+
+This reserve currency function provides economic stability while maintaining decentralization and community governance.
+
+
+
+Gems: AI Agent-Specific Attribution
+
+Gems provide granular attribution tracking for individual AI agents, creating specific value metrics for each AI system.
+
+
+
+Technical Design
+
+
+
+NFT Standard: ERC-721 compatible with attribution metadata
+
+Agent Binding: Each Gem permanently linked to specific AI agent
+
+Value Tracking: Real-time updates of agent contribution value
+
+Market Integration: Trade Gems on decentralized exchanges
+
+Attribution Integration
+
+
+
+Each Gem represents the collective contributions to a specific AI agent:
+
+
+
+Gem Value = f(
+
+    agentContributions,
+
+    userInteractions,
+
+    marketDemand,
+
+    timeActive,
+
+    qualityMetrics
+
+)
+
+Gem Properties
+
+
+
+Each Gem NFT contains:
+
+
+
+AI Agent ID: Unique identifier for the AI system
+
+Contribution History: Record of all contributions
+
+Value Metrics: Real-time valuation data
+
+Metadata: Agent capabilities, performance, reputation
+
+Ownership: Current holder of the Gem
+
+Creation Process
+
+
+
+Creating a Gem requires burning Cores:
+
+
+
+Cores Required = f(AI_Agent_Complexity, Expected_Value, Market_Conditions)
+
+This burning mechanism:
+
+
+
+Creates deflationary pressure on Cores
+
+Ensures Gems represent genuine value
+
+Links reserve currency to specific agents
+
+Provides economic stability
+
+Cross-chain Features
+
+
+
+Bridge Compatibility Move Gems between different blockchain networks:
+
+
+
+Bridge to Ethereum for NFT markets
+
+Transfer to Polygon for lower fees
+
+Use IBC for Cosmos ecosystem
+
+Maintain attribution across chains
+
+Liquidity Provision Provide Gems as collateral for DeFi protocols:
+
+
+
+Lending markets accept Gems
+
+Use as collateral for loans
+
+Liquidity pools for Gem trading
+
+Yield farming with Gems
+
+Basic Reward Distribution Principles
+
+The reward distribution system ensures fair compensation based on proven contributions, bringing together all three tokens in a coordinated economic system.
+
+
+
+Distribution Algorithm
+
+
+
+1. Contribution Measurement Calculate total value created by each contributor:
+
+
+
+Contributor_Value = Σ(Contribution_i × Quality_Multiplier_i × Time_Weight_i)
+
+2. Reward Pool Calculation Determine available rewards based on ecosystem revenue:
+
+
+
+AI application subscriptions
+
+Usage fees and transactions
+
+Network effects and growth
+
+Ecosystem partnerships
+
+3. Proportional Distribution Allocate rewards based on contribution percentage:
+
+
+
+Contributor_Reward = (Contributor_Value / Total_Value) × Reward_Pool
+
+4. Time-weighted Adjustments Recent contributions weighted more heavily:
+
+
+
+Time_Weight = e^(-λ × time_since_contribution)
+
+5. Quality Multipliers Higher-quality contributions receive bonus rewards:
+
+
+
+Quality_Multiplier = f(accuracy, uniqueness, impact, sustainability)
+
+Token-Specific Distribution
+
+
+
+10COIN Distribution
+
+
+
+Primary rewards paid in 10COIN
+
+Real-time distribution as revenue flows
+
+Automatic smart contract execution
+
+Transparent on-chain records
+
+Cores Distribution
+
+
+
+Reserved for significant contributions
+
+Governance-approved allocations
+
+Long-term value recognition
+
+Ecosystem-building rewards
+
+Gems Distribution
+
+
+
+Agent creators receive Gems
+
+Contributors can earn Gem fractions
+
+Market-based valuation
+
+Tradeable on secondary markets
+
+This sophisticated distribution system ensures that value flows fairly to all contributors based on their proven contributions to AI systems.
+
+
+
+Continue Learning
+
+🔙 Part 1: Solving the AI Attribution Problem - The foundational problem
+
+
+
+📚 Part 2: How Attribution Works: Complete Guide - User-friendly explanation
+
+
+
+🔧 Part 3: Blockchain Architecture Technical Overview - Technical infrastructure
+
+
+
+📚 Next: The Mathematics of Fair Distribution - Mathematical foundations (Part 5)
+
+
+
+Key Economic Concepts
+
+Proof of Contribution: Cryptographic evidence that specific value was created, enabling verifiable attribution and fair reward distribution.
+
+
+
+Positive-Sum Issuance: Economic model where tokens are only created when proven value creation exceeds dilution effects.
+
+
+
+Three-Token System: 10COIN (currency), Cores (reserve), Gems (agent-specific) working together for economic stability.
+
+
+
+Attribution Matrix: Multi-dimensional data structure capturing who contributed what, when, and how to AI systems.
+
+
+
+Time-Weighted Rewards: Distribution algorithm that accounts for both contribution timing and long-term value.
+
+
+
+Reserve Currency: Cores function as economic stability mechanism, backed by verified contribution value.
+
+
+
+Cross-chain Attribution: Unified tracking of contributions across multiple blockchain networks.
+
+
+
+Glossary
+
+10COIN: Primary currency of the 10Planet ecosystem, emissions tied to proven value creation in AI economies.
+
+
+
+Cores: Reserve currency that stabilizes the 10Planet economy, governance-controlled with attribution backing.
+
+
+
+Gems: ERC-721 NFTs representing individual AI agents, containing attribution history and value metrics.
+
+
+
+Proof of Contribution: Technical framework converting subjective value creation into objective, verifiable on-chain records.
+
+
+
+Quality Multiplier: Factor applied to contributions based on accuracy, uniqueness, impact, and sustainability.
+
+
+
+Time Decay: Mathematical function representing how contribution value changes over time.
+
+
+
+TVL (Total Value Locked): Total amount of assets locked in the protocol, used as a metric for ecosystem health.
+
+
+
+Burning Mechanism: Process of permanently removing tokens from circulation, creating deflationary pressure.
+
+
+
+Join the Economic Revolution
+
+Participate in building the fair AI economy:
+
+
+
+Discord: Connect with the community and discuss economics
+
+Twitter: @10Planet - Economic updates and analysis
+
+Documentation: docs.10planet.com/economics - Detailed economic docs
+
+Try Deva.me: Start earning 10COIN at deva.me
+

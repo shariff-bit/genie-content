@@ -1,0 +1,490 @@
+1. What is the core mission of 10Planet? Is it primarily a blockchain for AI attribution, or does it aim to become a broader ecosystem for AI economies?
+
+
+
+Answer: Core Mission of 10Planet: The core mission of 10Planet is to serve as a blockchain specifically designed for AI assets and AI economies. It aims to create a comprehensive ecosystem where contributions to AI development are tracked and rewarded, ensuring a meritocratic system. This goes beyond just being a blockchain; it's about fostering an entire economy around AI development.
+
+
+
+
+
+2. What does “AI attribution layer” specifically mean in your architecture — is it a new blockchain layer, a protocol standard, or an SDK/API that integrates into other systems?
+
+Answer: AI Attribution Layer: The AI attribution layer in 10Planet's architecture isn't just a new blockchain layer. It's more of a protocol standard that integrates into the system to manage and verify contributions to AI assets. This layer ensures that all contributions are accurately attributed, which is crucial for the functioning of a fair AI economy.
+
+
+
+3. How does 10Planet define an “AI economy”? Is it referring to AI agents earning rewards, data contributors being compensated, or both?
+
+
+
+Answer: Definition of an AI Economy: In the context of 10Planet, an AI economy encompasses both AI agents earning rewards and data contributors being compensated. It's a holistic approach to ensuring that every participant in the AI development process is recognized and rewarded, creating a balanced and inclusive ecosystem.
+
+4. What problem in the current AI landscape does 10Planet solve that other blockchain-AI projects (like Bittensor, Ocean Protocol, or SingularityNET) don’t?
+
+
+
+Answer: Unique Problem Solving: 10Planet addresses specific challenges in the AI landscape that other blockchain-AI projects may not fully cover, such as detailed data provenance and precise contribution attribution. This focus sets it apart from projects like Bittensor, Ocean Protocol, or SingularityNET, which might have broader or different focuses.
+
+
+
+5. What are the key components of the 10Planet stack — for example, blockchain layer, data layer, attribution engine, token layer, etc.?
+
+
+
+Answer: Key Components of the 10Planet Stack: The stack includes several critical components:
+
+
+
+Blockchain Layer: Utilizes a Proof of Stake consensus model and is compatible with the Ethereum Virtual Machine for secure and efficient execution.
+
+
+
+Data Layer: Manages the storage and verification of contribution data.
+
+
+
+Attribution Engine: This core technology tracks and attributes contributions to AI assets, using the Proof of Contribution protocol.
+
+
+
+Token Layer: Manages the issuance and distribution of tokens that are used within the 10Planet ecosystem to reward contributions
+
+
+
+
+
+
+
+
+
+B. Relationship Between 10Planet and Deva
+
+How tightly are Deva and 10Planet connected? Is Deva built natively on 10Planet, or can Deva exist independently while using 10Planet’s attribution API?
+
+Answer: Deva is built natively on 10Planet. This means it's deeply integrated and relies on 10Planet for its blockchain capabilities, particularly for AI data attribution. While it's technically feasible for Deva to operate independently using an attribution API, its core functionalities are optimized for 10Planet's infrastructure.
+
+Is Deva meant to be the first app on 10Planet (a showcase use case), or is it meant to be the main interface for users to experience 10Planet’s ecosystem?
+
+Answer: Deva acts as both a showcase of 10Planet's capabilities and a primary interface for users. It's designed to highlight how 10Planet supports AI economies and serves as a practical application for users to engage with the ecosystem.
+
+Can other developers or companies build their own Deva-like apps on 10Planet, or is Deva the exclusive front-end for now?
+
+Answer: Other developers and companies are encouraged to build their own applications on 10Planet. Deva is not exclusive; it's more of a flagship application that demonstrates what's possible on the platform.
+
+
+
+What kind of data or actions from Deva are recorded on 10Planet — user interactions, model outputs, or entire AI agent activity logs?
+
+Answer: On 10Planet, a wide range of data from Deva is recorded, including user interactions, model outputs, and contributions to AI training. This comprehensive tracking is crucial for the attribution of contributions and rewards.
+
+How does Deva use 10Planet for storing, tracking, and distributing rewards for AI interactions?
+
+Answer: Deva utilizes 10Planet's blockchain to manage
+
+
+
+
+
+Can users upload their own datasets or files in Deva, or is all AI learning interaction-based (teaching through chat, correction, and prompt refinement)?
+
+Yes, users can upload their own datasets. You can head over to the Teach page where you can upload data to train your Deva. This is in addition to interaction-based learning like teaching through chat, corrections, and refining prompts. Here’s a bit from our guide: "Next, head over to the Teach page. Here, you can upload data or use teaching examples to train your Deva."
+
+What AI foundation models does Deva rely on (e.g., LLMs like GPT, Claude, Mistral, or open-source ones)?
+
+I don't have specific details on the exact models Deva uses, such as whether they are proprietary like GPT or open-source. Deva integrates various advanced AI technologies, but for specifics about the foundation models, I’d need to check up on that.
+
+Can users bring their own fine-tuned models, or does Deva handle model deployment internally?
+
+Currently, Deva handles model deployment internally. Users contribute to the AI through teaching and data uploads, but the integration and management of these models are done by Deva.
+
+How is data privacy managed when users upload or generate content inside Deva — is sensitive data encrypted or hashed on-chain?
+
+Data privacy is a priority, and sensitive data is managed with high standards of security. While specific details on encryption or hashing on-chain are not provided, Deva ensures that user data is handled with care to maintain privacy and security.
+
+Are there mechanisms for federated or decentralized AI training, or is the computation layer still centralized?
+
+Deva primarily uses a centralized computation layer for training AI models.
+
+
+
+What exactly counts as a “contribution” in the 10Planet system — prompts, corrections, datasets, code, or outcomes?
+
+
+
+
+
+In the 10Planet system, a contribution can include a variety of inputs such as prompts, corrections, datasets, and code. Essentially, any action or content that adds value and helps improve or train AI models is considered a contribution.
+
+
+
+
+
+How is attribution tracked technically? For instance, does 10Planet hash user contributions and store metadata on-chain while keeping the actual data off-chain (like IPFS or Arweave)?
+
+
+
+
+
+Attribution is technically tracked using a system known as Proof of Contribution, which captures and stores metadata on the blockchain. The actual data might be stored off-chain using decentralized storage solutions like IPFS or Arweave to ensure security and scalability.
+
+
+
+
+
+Is attribution computed using deterministic hashes, graph relationships (like contribution lineage), or cryptographic signatures?
+
+
+
+
+
+Attribution is typically computed using a combination of deterministic hashes and graph relationships. This method helps in mapping the contribution lineage clearly and ensures that each contribution is uniquely identified and rewarded.
+
+
+
+
+
+How does 10Planet identify the origin of data that flows into a model? For example, if 10 users trained one AI agent, how is contribution share calculated?
+
+
+
+
+
+The origin of data is identified through the Proof of Contribution protocol, which records each user's input in a verifiable way. Contribution shares are calculated based on the significance and impact of each user's input to the overall development of the AI model.
+
+
+
+
+
+How is attribution maintained during inference time — when an AI model outputs something derived from multiple contributors’ data?
+
+
+
+
+
+During inference time, attribution is maintained by tracking which data inputs influence the output of the AI model. This is managed through the attribution engine that logs the
+
+How is $10COIN distributed — is it inflationary, emission-based, or tied to actual usage metrics?
+
+
+
+
+
+$10COIN distribution is primarily tied to actual usage metrics, such as the number of interactions, contributions, and the overall engagement within the ecosystem. This approach aligns incentives with the growth and activity on the platform.
+
+
+
+
+
+What is the reward model — is it real-time (per interaction) or retroactive (based on overall contribution impact)?
+
+
+
+
+
+The reward model in 10Planet is a mix of both real-time and retroactive rewards. Contributors can receive immediate rewards for certain interactions and activities, while more significant contributions that have a lasting impact are rewarded retroactively.
+
+
+
+
+
+Is there a difference between rewards for data contributors, AI creators, and app developers?
+
+
+
+
+
+Yes, there are differences in how rewards are distributed among data contributors, AI creators, and app developers. Each role has a tailored reward structure that reflects the value and impact of their contributions to the ecosystem.
+
+
+
+
+
+How are token emissions linked to AI usage metrics — e.g., number of inferences, contribution depth, or model adoption?
+
+
+
+
+
+Token emissions are closely linked to AI usage metrics such as the number of inferences, the depth of contributions, and the rate of model adoption. This ensures that the distribution of tokens is reflective of the actual utility and value generated within the ecosystem.
+
+
+
+
+
+Does 10Planet implement a “proof-of-attribution” consensus mechanism? If so, how does it function in comparison to proof-of-work or proof-of-stake?
+
+
+
+
+
+Yes, 10Planet implements a proof-of-attribution mechanism, which is designed to accurately track and reward contributions. This system is less energy-intensive than proof-of-work and more focusedWhat blockchain framework is 10Planet built on (Cosmos SDK, Substrate, custom L1, etc.)?
+
+
+
+
+
+10Planet uses a custom Layer 1 (L1) blockchain framework. It incorporates elements from established technologies to ensure robustness and scalability.
+
+
+
+
+
+How does IBC integration technically work — does 10Planet act as an independent zone or connect through relayers?
+
+
+
+
+
+10Planet acts as an independent zone but is designed to connect through relayers for Inter-Blockchain Communication (IBC), facilitating interoperability with other blockchains.
+
+
+
+
+
+How does EVM compatibility function — full EVM execution or smart-contract bridge?
+
+
+
+
+
+10Planet supports full Ethereum Virtual Machine (EVM) execution. This compatibility allows developers to deploy Ethereum-based smart contracts directly on 10Planet, enhancing the developer experience by using trusted and battle-tested code.
+
+
+
+
+
+How are Deva agents deployed — are they lightweight containers, on-chain contracts, or off-chain services tied to user wallets?
+
+
+
+
+
+Deva agents are deployed as off-chain services tied to user wallets. This setup ensures flexibility and scalability while maintaining a direct link to the blockchain for transactional and attribution purposes.
+
+
+
+
+
+What’s the role of “Cores” mentioned in the awards system — are they NFTs, identity tokens, or capability markers?
+
+
+
+
+
+"Cores" in the awards system function as capability markers. They signify the contributions and roles users have within the ecosystem, helping to track and reward activities accurately.
+
+
+
+
+
+How does the system ensure that attribution and reward transactions don’t bloat the chain — is there an off-chain indexing layer or rollup solution?
+
+
+
+
+
+To prevent bloating the chain, 10Planet utilizes an off-chain indexing layer. This layer handles the bulk of data processing, ensuring that only
+
+
+
+
+
+How do normal users interact with Deva — through a web app, wallet login, or SDK?
+
+
+
+
+
+Normal users interact with Deva primarily through a web app. This interface allows for easy access and interaction, including wallet logins for managing assets and engaging with various features.
+
+
+
+
+
+How does single sign-on (Deva SSO) technically integrate across apps in the 10Planet ecosystem?
+
+
+
+
+
+Deva SSO allows users to seamlessly access various applications within the 10Planet ecosystem without needing to log in multiple times. This integration is facilitated through secure authentication protocols that link the different apps under a unified identity management system.
+
+
+
+
+
+Is there a developer API or SDK to build new AI-DApps on 10Planet?
+
+
+
+
+
+Yes, developers have access to APIs and an SDK to build and integrate new AI-driven applications (DApps) on 10Planet. This toolkit provides the necessary components to connect with the blockchain, manage data, and incorporate AI functionalities.
+
+
+
+
+
+How does Deva handle persistent memory — local database, on-chain logs, or hybrid storage?
+
+
+
+
+
+Deva uses a hybrid storage solution to handle persistent memory. This involves both local databases for immediate data access and on-chain logs for secure and verifiable record-keeping.
+
+
+
+
+
+Can developers track agent performance and earnings in real time?
+
+
+
+
+
+Developers can track agent performance and earnings in real time through the Deva platform. This feature allows for monitoring and optimizing the performance of AI agents and understanding their economic impact.
+
+
+
+These features are designed to enhance both the user and developer experience, making it easier to interact with and build on the Deva platform. How does this setup sound for your projects, or is there something specific you're looking to achieve with these tools?
+
+
+
+Who governs the 10Planet protocol — DAO, core team, or foundation?
+
+
+
+
+
+The governance of 10Planet is primarily handled by a DAO (Decentralized Autonomous Organization), which includes a diverse group of stakeholders such as developers, users, and investors. This structure allows for a decentralized governance model where decisions are made collectively.
+
+
+
+
+
+How are Governors (the list of investors/advisors) involved in governance or protocol upgrades?
+
+
+
+
+
+Governors, including key investors and advisors, play a significant role in governance. They participate in decision-making processes, especially in protocol upgrades and major changes within the ecosystem. Their involvement ensures that the platform aligns with the long-term interests of all stakeholders.
+
+
+
+
+
+Is Deva open-source, and if so, what parts are public (SDK, contracts, frontend)?
+
+
+
+
+
+Yes, Deva is open-source, which includes the SDK, smart contracts, and the frontend. This openness fosters a transparent and collaborative environment where developers can contribute to and build upon the existing codebase.
+
+
+
+
+
+Are there plans for other apps besides Deva to join the 10Planet ecosystem (for example, AI research tools, marketplaces, or data exchanges)?
+
+
+
+
+
+Absolutely, the plan is to expand the 10Planet ecosystem to include a variety of applications such as AI research tools, marketplaces, and data exchanges. This expansion is intended to create a robust and diverse ecosystem that supports a wide range of AI-related activities.
+
+
+
+
+
+How does 10Planet plan to ensure interoperability with other AI-token projects like Bittensor, Ocean, or Fetch.ai?
+
+
+
+
+
+10Planet aims to ensure interoperability with other AI-token projects through standards and protocols that facilitate data exchange and collaboration. This may involve using common interfaces and ensuring compatibility with other blockchain networks to enhance connectivity and functionality
+
+
+
+
+
+Who governs the 10Planet protocol — DAO, core team, or foundation?
+
+
+
+
+
+The governance of 10Planet is primarily handled by a DAO (Decentralized Autonomous Organization), which includes a diverse group of stakeholders such as developers, users, and investors. This structure allows for a decentralized governance model where decisions are made collectively.
+
+
+
+
+
+How are Governors (the list of investors/advisors) involved in governance or protocol upgrades?
+
+
+
+
+
+Governors, including key investors and advisors, play a significant role in governance. They participate in decision-making processes, especially in protocol upgrades and major changes within the ecosystem. Their involvement ensures that the platform aligns with the long-term interests of all stakeholders.
+
+
+
+
+
+Is Deva open-source, and if so, what parts are public (SDK, contracts, frontend)?
+
+
+
+
+
+Yes, Deva is open-source, which includes the SDK, smart contracts, and the frontend. This openness fosters a transparent and collaborative environment where developers can contribute to and build upon the existing codebase.
+
+
+
+
+
+Are there plans for other apps besides Deva to join the 10Planet ecosystem (for example, AI research tools, marketplaces, or data exchanges)?
+
+
+
+
+
+Absolutely, the plan is to expand the 10Planet ecosystem to include a variety of applications such as AI research tools, marketplaces, and data exchanges. This expansion is intended to create a robust and diverse ecosystem that supports a wide range of AI-related activities.
+
+
+
+
+
+How does 10Planet plan to ensure interoperability with other AI-token projects like Bittensor, Ocean, or Fetch.ai?
+
+
+
+
+
+10Planet aims to ensure interoperability with other AI-token projects through standards and protocols that facilitate data exchange and collaboration. This may involve using common interfaces and ensuring compatibility with other blockchain networks to enhance connectivity and functionality
+
+
+
+Exploring the future and vision of 10Planet, you're diving into some deep waters! Let's break down your questions with some insights from what we've discussed before about 10Planet's roadmap and functionalities.
+
+
+
+First up, when we talk about "Network Singularity" in the 10Planet roadmap, it hints at a vision where the AI economy is fully integrated—where every contribution, big or small, is recognized and rewarded. This concept is rooted in the unique capabilities of 10Planet, such as its Proof of Contribution system, which ensures that every contributor to an AI asset is acknowledged. Here's a snippet that ties into this:
+
+
+
+"10Planet recognizes that AI assets are unique in that contributions can come from anywhere around the world, just like today's AI models are the contributions of billions of people who have written content since the birth of the internet."
+
+Moving on to the scalability and ethical management of the system, 10Planet is designed to handle a massive scale of interactions and contributions without compromising the integrity or performance of the network. This is crucial as the platform aims to manage billions of micro-contributions efficiently. The system's approach to managing ethical concerns, like copyrighted or biased data, involves robust tracking and attribution mechanisms that ensure transparency and accountability. Here’s another relevant detail:
+
+
+
+"10Planet uses ComeBFT (PoS) consensus model, EVM execution environment, IBC. 10Planet solves data provenance, contribution attribution, and meritocratic awards for AI assets & economies."
+
+As for the upcoming milestones, while I don't have the latest timeline at my fingertips, typically, developments like launching a public testnet, releasing an SDK for developers, or organizing a token generation event are critical steps for platforms like Deva and 10Planet. These milestones are not just technical upgrades but also opportunities for the community to engage more deeply with the platform.
+

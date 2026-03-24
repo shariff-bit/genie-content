@@ -1,0 +1,1142 @@
+The Mathematics of Fair AI Distribution on Blockchain
+
+Explore the mathematical challenges and principles behind 10Planet's fair attribution system. Understand why mathematics is essential for fair value distribution in AI economies.
+
+
+
+10Planet Team
+
+10Planet Team
+
+Building the future of AI attribution and fair value distribution
+
+October 25, 2024
+
+11 min read
+
+The Mathematics of Fair AI Distribution on Blockchain
+
+The Mathematics of Fair AI Distribution on Blockchain
+
+📚 Series: Understanding 10Planet | Part 5 of 5
+
+
+
+Fair distribution in AI economies isn't just a philosophical ideal—it's a complex mathematical problem that requires sophisticated algorithms, multi-dimensional calculations, and real-time economic modeling. As protocol developers and researchers, you understand that "fairness" must be mathematically rigorous, economically sustainable, and computationally efficient.
+
+
+
+This article explores the mathematical foundations and challenges that make 10Planet's fair attribution system possible. We'll examine the x/brahma mathematical engine, analyze the principles behind the tokenomics algorithms, and discuss the complex problems that must be solved to ensure value flows to the people who create it.
+
+
+
+If you're building attribution protocols, researching tokenomics mechanisms, or architecting next-generation blockchain systems, this exploration of 10Planet's mathematical approach will provide both theoretical insights and an understanding of the open challenges in this space.
+
+
+
+Note: This article discusses mathematical principles and challenges. Many of these represent ongoing research directions rather than fully proven implementations. We prioritize honesty about what's theoretical versus what's been built.
+
+
+
+Prerequisites: This article assumes familiarity with:
+
+
+
+10Planet's attribution system
+
+Blockchain architecture fundamentals
+
+Token economics basics
+
+Basic understanding of algorithms, statistics, and economic theory
+
+Mathematical Fairness in AI Economies
+
+The attribution problem in AI economies presents unique mathematical challenges that traditional blockchain systems weren't designed to solve. While existing networks excel at tracking asset ownership, AI attribution requires measuring and verifying subjective value creation across multiple dimensions simultaneously.
+
+
+
+The Core Mathematical Challenges
+
+1. Multi-dimensional Value Measurement
+
+
+
+How do you create mathematical models that fairly compare training data contributions versus feedback improvements versus governance participation?
+
+
+
+The challenge lies in establishing mathematical equivalences between fundamentally different types of value creation. Traditional economic models assume goods are commensurable (comparable on a single scale), but AI contributions span qualitatively different domains—data provision, quality feedback, community building, code development—each requiring different assessment criteria.
+
+
+
+2. Temporal Attribution Decay
+
+
+
+What mathematical approaches can accurately represent how contribution value changes over time?
+
+
+
+AI systems evolve continuously. Early contributions may have foundational value that compounds over time, but recent improvements might be more relevant to current performance. The mathematical framework must balance these temporal dynamics—recognizing both pioneering contributions and ongoing maintenance.
+
+
+
+3. Quality vs. Quantity Balance
+
+
+
+How do you prevent high-volume, low-value contributions from diluting high-value contributions in calculations?
+
+
+
+A simple sum or count of contributions creates perverse incentives for gaming the system through volume rather than quality. The mathematics must incorporate quality assessment while remaining resistant to manipulation.
+
+
+
+4. Economic Sustainability
+
+
+
+What mathematical constraints ensure that value distribution mechanisms don't collapse the underlying economic model?
+
+
+
+The system must be demonstrably positive-sum over the long term. If token emissions exceed value creation, inflation erodes everyone's holdings. If rewards are too conservative, contributors aren't fairly compensated. Finding the mathematical balance is critical.
+
+
+
+5. Real-time Computation at Scale
+
+
+
+How do you make complex attribution mathematics computationally feasible for millions of contributors?
+
+
+
+Theoretical elegance must meet practical performance constraints. The mathematics must be both sophisticated enough to capture fairness and efficient enough to execute in real-time at global scale.
+
+
+
+10Planet's Mathematical Philosophy
+
+The foundation of 10Planet's approach rests on what we call "positive-sum mathematical frameworks"—a principle that every operation in the attribution system should satisfy a fundamental economic constraint:
+
+
+
+Accretive Value (contribution) > Dilutive Effect (token emission)
+
+This isn't merely an economic guideline—it's a mathematical constraint that shapes algorithm design. The mathematics should demonstrate that value creation exceeds value dilution, or rewards shouldn't be distributed.
+
+
+
+This constraint transforms the attribution problem from "how do we measure contributions?" to "how do we prove that measuring and rewarding contributions creates net positive value for all participants?"
+
+
+
+This is a difficult mathematical challenge. It requires:
+
+
+
+Quantifying subjective value creation
+
+Modeling network effects and ecosystem growth
+
+Predicting long-term value retention
+
+Accounting for market dynamics and speculation
+
+We're honest that fully solving this is an ongoing research challenge, not a completed mathematical proof.
+
+
+
+The x/brahma Mathematical Engine
+
+At the heart of 10Planet's attribution system lies the x/brahma module—a mathematical engine designed to conduct continuous operations that work toward fair value distribution across complex, multi-dimensional contribution spaces.
+
+
+
+Matrix-Based Attribution Theory
+
+The x/brahma engine operates on the principle that fair attribution requires multi-dimensional analysis. Traditional attribution systems use simple metrics (time spent, transactions completed), but AI economies require capturing relationships between different types of value creation.
+
+
+
+Conceptual Framework
+
+
+
+The system conceptually constructs attribution matrices where each element represents relationships between contributors, AI systems, contribution types, and temporal factors:
+
+
+
+AttributionSpace[ai_system][contributor][contribution_type][time_window] = value_assessment
+
+These aren't simple static databases—they're dynamic structures that evolve as new contributions are added. Each new contribution potentially updates multiple relationships in this multi-dimensional space.
+
+
+
+Multi-dimensional Contribution Analysis
+
+
+
+The mathematical engine must handle six distinct categories of contribution, each requiring different treatment:
+
+
+
+Train (T): Direct AI training contributions requiring quality weighting
+
+Refer (R): Network effect contributions needing exponential growth modeling
+
+Create (C): Original content creation demanding uniqueness assessment
+
+Distribute (D): Value distribution requiring reach and amplification metrics
+
+Govern (G): Governance participation needing decision impact weighting
+
+Build (B): Technical development requiring complexity and longevity factors
+
+The Mathematical Challenge
+
+
+
+Creating fair weighting functions that allow these fundamentally different contribution types to be compared is an open problem in mechanism design. How much is high-quality training data worth compared to good governance decisions? How do we weight code contributions against community building?
+
+
+
+These questions don't have perfect mathematical answers—they require ongoing calibration, community governance, and empirical observation of what creates lasting value.
+
+
+
+Continuous Matrix Operations
+
+The x/brahma engine performs what we describe as "continuous matrix operations" to update attribution calculations in real-time as new contributions occur.
+
+
+
+Theoretical Approach
+
+
+
+Each new contribution should trigger updates to the attribution relationships across the network. The mathematical complexity arises from ensuring that these updates:
+
+
+
+Maintain Conservation: Total attribution should equal total value created
+
+Ensure Consistency: Operations should be order-independent for simultaneous contributions
+
+Support Convergence: Values should stabilize over time rather than oscillating
+
+Enable Efficiency: Calculations must complete in real-time despite network scale
+
+These requirements can conflict. For example, perfect conservation and perfect efficiency often trade off against each other. The mathematical challenge is finding appropriate balances.
+
+
+
+Proof of Contribution Structures
+
+The mathematical engine generates cryptographic proofs for each attribution calculation, creating verifiable evidence that contributions have been measured according to the system's rules.
+
+
+
+Verification Layers
+
+
+
+Each contribution should generate proof structures satisfying multiple verification requirements:
+
+
+
+Cryptographic Integrity: Digital signatures and merkle trees ensure data authenticity
+
+Computational Consistency: Calculations should be reproducible by independent validators
+
+Economic Constraints: Results should satisfy positive-sum requirements
+
+Temporal Accuracy: Time-based calculations must account for contribution decay
+
+The Challenge of Proving Fairness
+
+
+
+Creating proof systems that are computationally efficient while providing guarantees about fairness is difficult. We can prove that calculations followed the protocol, but proving that the protocol itself is "fair" in some absolute sense is a deeper philosophical and mathematical question.
+
+
+
+Tokenomics Mathematics
+
+10COIN Emission and Positive-Sum Principles
+
+The 10COIN emission system aims to only issue tokens when value creation justifies it—a challenging mathematical and empirical problem.
+
+
+
+Positive-Sum Framework
+
+
+
+The core principle is that for any token emission, the system should have evidence that:
+
+
+
+Value Created Per Token > Dilution Effect Per Token
+
+This creates a constraint where token emissions should be derived from measured value creation in the ecosystem, not arbitrary schedules.
+
+
+
+The Measurement Challenge
+
+
+
+The difficult part is "value created." How do you measure:
+
+
+
+Subjective improvements in AI quality?
+
+Long-term ecosystem growth?
+
+Network effects that compound over time?
+
+The difference between genuine value and speculative bubbles?
+
+Market Integration Approach
+
+
+
+The emission calculations incorporate rolling-average market data over extended time windows (e.g., 90 days) to smooth short-term volatility while responding to long-term trends.
+
+
+
+This requires statistical techniques to distinguish between:
+
+
+
+Genuine ecosystem growth (should influence emissions)
+
+Speculative price movements (should not influence emissions)
+
+Market-wide crypto trends (partially relevant)
+
+Project-specific developments (highly relevant)
+
+Separating these signals is a classic problem in time-series analysis and econometrics, without perfect solutions.
+
+
+
+Open Problems
+
+
+
+Key challenges include:
+
+
+
+Accurately measuring "value created" in subjective AI interactions
+
+Calculating dilution effects across complex token distributions
+
+Creating time-weighted averages that resist manipulation
+
+Balancing responsiveness with stability
+
+Cores Reserve Currency Modeling
+
+Cores function as a stabilization mechanism—a reserve currency backing the 10Planet economy through governance-controlled supply.
+
+
+
+Reserve Currency Principles
+
+
+
+The mathematical relationship between Cores and the ecosystem follows reserve banking concepts, where Cores represent a percentage of total ecosystem value. The challenge is creating governance mechanisms that can:
+
+
+
+Accurately assess total ecosystem value
+
+Make sound decisions about Core emissions
+
+Respond to changing conditions
+
+Resist manipulation or short-term thinking
+
+Attribution-Backed Supply
+
+
+
+Each Core creation should require proof of contribution value. The mathematical structure must demonstrate sufficient value has been created to justify new Core emissions without compromising backing ratios.
+
+
+
+Governance Mathematics
+
+
+
+The framework for Core supply management relies on weighted voting where 10COIN stakers make collective decisions. Mathematical challenges include:
+
+
+
+Preventing plutocracy while respecting stake
+
+Aggregating preferences accurately
+
+Resisting collusion or manipulation
+
+Ensuring decisions reflect long-term ecosystem health
+
+Some blockchain systems explore quadratic voting (where vote cost scales quadratically) as one approach to balance these concerns, though it introduces its own trade-offs.
+
+
+
+Gem NFT Mathematics and Burning
+
+Gem NFTs provide agent-specific attribution, creating individual models for each AI agent's contribution value.
+
+
+
+Agent-Specific Valuation
+
+
+
+Each AI agent receives modeling through Gems that track:
+
+
+
+Contribution value over time
+
+Market performance and demand
+
+Ecosystem impact and network effects
+
+Long-term sustainability indicators
+
+The mathematical framework must account for interactions between these factors—they're not independent variables.
+
+
+
+Burning Mechanisms
+
+
+
+The system implements burning where Cores must be permanently removed to create Gems. This creates deflationary pressure while ensuring Gem creation represents genuine value commitment.
+
+
+
+The Optimal Ratio Problem
+
+
+
+Determining optimal burning ratios is an ongoing challenge:
+
+
+
+Too high: Gem creation becomes prohibitively expensive
+
+Too low: Gems don't have economic weight, burning doesn't provide deflation
+
+Dynamic: Optimal ratios likely change as the ecosystem evolves
+
+Finding the right balance requires empirical observation and adaptive governance.
+
+
+
+The Dilutive Math Framework
+
+Accretive Value vs. Dilutive Loss
+
+The mathematical foundation of 10Planet's economic sustainability rests on analyzing the relationship between value creation and token dilution.
+
+
+
+Positive-Sum Definition
+
+
+
+The system aims to satisfy conditions where:
+
+
+
+Accretive Value Per Existing Token > Dilutive Effect Per Existing Token
+
+This means new token creation should benefit existing holders through increased network value, not just dilute their share.
+
+
+
+Modeling Network Effects
+
+
+
+This requires mathematical models of network effects—how new participants and contributions create value for existing participants. Network effects are notoriously difficult to model precisely because they involve:
+
+
+
+Complex interdependencies between participants
+
+Threshold effects and tipping points
+
+Long-term compounding that's hard to predict
+
+Subjective value that varies by participant
+
+Verification Challenges
+
+
+
+Proving positive-sum conditions requires:
+
+
+
+Quantitative measurement of value creation (subjective)
+
+Network effect modeling (complex)
+
+Statistical significance testing (noisy data)
+
+Long-term economic modeling (uncertain)
+
+We're exploring approaches but acknowledge these are difficult problems without perfect solutions.
+
+
+
+Self-Correcting Mechanisms
+
+The mathematical framework should include self-correction for errors in value assessment or contribution measurement.
+
+
+
+Error Detection Approach
+
+
+
+The system should compare predicted value creation with actual observed outcomes, using statistical analysis to identify systematic errors in attribution calculations.
+
+
+
+When models prove inaccurate, the system could implement "deducted emissions"—corrections that adjust future distributions to account for past errors.
+
+
+
+The Learning Problem
+
+
+
+Self-correction mechanisms should use learning algorithms that improve attribution accuracy over time. This requires:
+
+
+
+Distinguishing random variation from systematic bias
+
+Deciding when to update models vs. when to maintain stability
+
+Avoiding overfitting to recent data
+
+Balancing adaptation with predictability
+
+These trade-offs are fundamental to any adaptive system.
+
+
+
+Rolling-Average Models
+
+The system implements rolling averages (e.g., 90-day windows) for Total Value Locked (TVL) calculations, creating smoothing functions that resist short-term manipulation.
+
+
+
+Statistical Smoothing
+
+
+
+Rolling averages give more weight to recent data while maintaining stability. The challenge is choosing weighting functions that:
+
+
+
+Accurately reflect economic reality
+
+Prevent gaming or wash trading
+
+Respond to genuine trends
+
+Don't overreact to noise
+
+Integration with Rewards
+
+
+
+Rolling-average TVL data should integrate with reward calculations, maintaining consistency across different time scales and contribution types.
+
+
+
+Statistical Attribution Representation
+
+Converting Interactions to Mathematical Models
+
+One of the most complex challenges involves converting subjective human-AI interactions into objective values for attribution calculations.
+
+
+
+Modeling Subjective Value
+
+
+
+The system must assess value of diverse contributions:
+
+
+
+Training data quality and uniqueness
+
+Feedback accuracy and helpfulness
+
+Improvement suggestions and implementation success
+
+Community building and network effects
+
+Each of these is partially subjective. Quality training data is valuable, but "quality" depends on context and goals.
+
+
+
+Statistical Requirements
+
+
+
+The framework requires statistical techniques to:
+
+
+
+Normalize contributions across different AI systems and use cases
+
+Account for varying contributor skill levels and experience
+
+Detect gaming through pattern recognition
+
+Maintain consistency across different interaction types
+
+Outlier Detection and Gaming Resistance
+
+
+
+Statistical methods can identify suspicious patterns:
+
+
+
+Abnormally high volumes from single sources
+
+Repeated similar contributions
+
+Coordination among multiple accounts
+
+Contributions that don't correlate with value creation
+
+But sophisticated gamers can potentially evade simple statistical checks, requiring ongoing vigilance and method evolution.
+
+
+
+Dual Attribution System
+
+The system explores a dual framework combining direct contribution measurement with market-based valuation.
+
+
+
+Multiple Data Sources
+
+
+
+Combining:
+
+
+
+Direct measurements from AI interactions
+
+Market data from token valuations
+
+Network metrics from ecosystem growth
+
+Quality assessments from peer review and algorithms
+
+Cross-Validation
+
+
+
+The framework should cross-validate attribution accuracy across data sources, ensuring models reflect genuine value rather than measurement artifacts.
+
+
+
+The Integration Challenge
+
+
+
+How much weight to give each data source? Direct measurements are more objective but limited in scope. Market data incorporates wider information but includes speculation. Finding the right balance is an ongoing empirical question.
+
+
+
+Economic Distribution Theory
+
+AI GDP vs. AI Market Cap Models
+
+10Planet's economic distribution aims to balance real economic output (AI GDP from actual usage revenue) with market valuations (token market caps).
+
+
+
+Framework for Balance
+
+
+
+The system must weight:
+
+
+
+Real economic activity (usage, revenue)
+
+Market valuations (may include speculation)
+
+Network effects (create value beyond direct usage)
+
+Long-term sustainability factors
+
+Statistical Challenges
+
+
+
+Distinguishing genuine economic activity from speculative movements requires sophisticated statistical techniques. Financial econometrics offers approaches, but they're imperfect—even traditional finance struggles to separate fundamental value from speculation.
+
+
+
+Flat Statistical Representation
+
+The system explores mathematical models creating "flat" statistical representations of AI usage and contribution—unified metrics for diverse activities.
+
+
+
+Abstraction Requirements
+
+
+
+Flat representations must:
+
+
+
+Make diverse contribution types comparable
+
+Maintain statistical accuracy across contexts
+
+Enable meaningful aggregation
+
+Preserve information for fair attribution
+
+The Dimensionality Reduction Problem
+
+
+
+This is fundamentally a dimensionality reduction problem: compressing multi-dimensional data into usable metrics while preserving what matters.
+
+
+
+Techniques like principal component analysis (PCA) or other embeddings can help, but they require trade-offs between simplicity and information preservation.
+
+
+
+Protocol Governance Mathematics
+
+Voting Mechanisms and Consensus
+
+10Planet's governance implements weighted voting where 10COIN stakers participate in protocol decisions.
+
+
+
+Voting Design Challenges
+
+
+
+Governance mathematics must ensure:
+
+
+
+Voting outcomes reflect stakeholder preferences
+
+Mechanisms resist manipulation or collusion
+
+Algorithms converge to stable decisions
+
+Long-term protocol sustainability
+
+Quadratic and Alternative Voting
+
+
+
+Some systems explore quadratic voting where voting power scales with the square root of stake, creating incentives for broader participation while preventing excessive concentration.
+
+
+
+Other approaches include:
+
+
+
+Conviction voting (time-weighted preferences)
+
+Futarchy (betting on outcomes)
+
+Delegative democracy (liquid democracy)
+
+Each has mathematical trade-offs between different desirable properties.
+
+
+
+The Impossibility Results
+
+
+
+Social choice theory proves that no voting system perfectly satisfies all desirable properties simultaneously (Arrow's impossibility theorem). The mathematical challenge is choosing which trade-offs to make.
+
+
+
+Economic Parameter Optimization
+
+The protocol should include frameworks for optimizing economic parameters based on ecosystem performance.
+
+
+
+Optimization Challenges
+
+
+
+Parameter optimization requires:
+
+
+
+Statistical analysis of ecosystem health
+
+Mathematical modeling of parameter impacts
+
+Balancing multiple competing objectives
+
+Ensuring protocol stability
+
+Adaptive Mechanisms
+
+
+
+The system could implement learning algorithms that adapt parameters based on measured outcomes, creating feedback loops for improvement.
+
+
+
+The Exploration-Exploitation Trade-off
+
+
+
+Adaptive systems face the classic exploration-exploitation dilemma:
+
+
+
+Exploit: Use current best parameters
+
+Explore: Try alternatives that might be better
+
+Too much exploitation and you never improve. Too much exploration and you're unstable. Finding the right balance is mathematically challenging.
+
+
+
+Implementation and Research
+
+Computational Complexity Considerations
+
+The mathematical algorithms must be computationally feasible at scale:
+
+
+
+Matrix operations: Must scale to millions of contributors efficiently
+
+Statistical sampling: Large-scale data analysis requires smart sampling
+
+Optimization: Algorithms must converge in reasonable time
+
+Approximation: Sometimes approximate solutions are necessary for performance
+
+Accuracy vs. Performance Trade-offs
+
+
+
+Perfect accuracy may be computationally infeasible. The question becomes: how much approximation is acceptable? What error bounds are tolerable?
+
+
+
+These are engineering questions as much as mathematical ones.
+
+
+
+Verification and Auditing
+
+Complex mathematical frameworks require verification:
+
+
+
+Algorithm correctness: Does the code do what the math says?
+
+Statistical validation: Are attribution measurements accurate?
+
+Economic modeling: Is long-term sustainability assured?
+
+Security: Are there attack vectors?
+
+The Oracle Problem
+
+
+
+Verifying correctness requires knowing ground truth. But for subjective value in AI contributions, there may not be objective ground truth. Verification becomes statistical and comparative rather than absolute.
+
+
+
+Open Research Directions
+
+The mathematical frameworks represent ongoing research with numerous open problems:
+
+
+
+Attribution Mathematics
+
+
+
+More accurate models for subjective value measurement
+
+Frameworks for increasingly complex contribution types
+
+Statistical techniques for cross-validation
+
+Fair attribution across different cultural contexts
+
+Tokenomics Mathematics
+
+
+
+Mathematical models for positive-sum economic systems
+
+Statistical techniques for market analysis
+
+Sustainable token emission algorithms
+
+Governance and consensus mechanisms
+
+Economic Distribution
+
+
+
+Models balancing multiple economic indicators
+
+Techniques for long-term sustainability analysis
+
+Frameworks for adaptive economic systems
+
+Cross-chain economic integration
+
+Fundamental Open Questions
+
+
+
+Several mathematical questions remain genuinely open:
+
+
+
+Optimal weighting across contribution types: Can we mathematically prove any framework fairly compares fundamentally different contribution types?
+
+
+
+Time decay functions: What's the optimal mathematical form for time-decay that balances recency with foundational contributions?
+
+
+
+Gaming resistance: Can we prove any attribution system is strategy-proof (incentive-compatible)?
+
+
+
+Scalability limits: What are theoretical limits of real-time attribution at planetary scale?
+
+
+
+These aren't questions with obvious answers—they represent active research areas where the field is still evolving.
+
+
+
+Honest Assessment
+
+What's Proven vs. Theoretical
+
+It's important to distinguish what's been demonstrated from what remains theoretical:
+
+
+
+Demonstrated:
+
+
+
+Blockchain systems can track contributions immutably
+
+Smart contracts can automate reward distribution
+
+Cryptographic proofs can verify data integrity
+
+Statistical methods can detect some gaming patterns
+
+Theoretical/In Progress:
+
+
+
+Perfect mathematical fairness across contribution types
+
+Guaranteed positive-sum token economics
+
+Optimal governance mechanisms
+
+Complete gaming resistance
+
+Open Problems:
+
+
+
+Measuring subjective value objectively
+
+Proving long-term economic sustainability
+
+Handling all edge cases and attack vectors
+
+Scaling to billions of daily interactions
+
+The Path Forward
+
+Building truly fair AI attribution systems is a long-term research challenge. 10Planet's approach:
+
+
+
+Start with principles: Establish mathematical foundations even if imperfect
+
+Build incrementally: Implement, observe, refine
+
+Stay honest: Acknowledge limitations and unknowns
+
+Collaborate openly: Share research and learn from the community
+
+Adapt continuously: Update models based on real-world data
+
+The mathematics of fair distribution isn't a solved problem—it's an ongoing research program. We're making progress, but maintaining intellectual honesty about what we know and don't know is crucial.
+
+
+
+Continue Learning
+
+🔙 Part 1: Solving the AI Attribution Problem - The foundational problem
+
+
+
+📚 Part 2: How Attribution Works: Complete Guide - User-friendly explanation
+
+
+
+🔧 Part 3: Blockchain Architecture Technical Overview - Technical infrastructure
+
+
+
+💰 Part 4: Token Economics & Attribution System - Economic mechanisms
+
+
+
+Key Concepts
+
+Mathematical Fairness: The challenge of creating algorithms that provably distribute value fairly across qualitatively different types of contributions.
+
+
+
+Positive-Sum Economics: Economic systems where new participation creates more value than it consumes, benefiting existing participants.
+
+
+
+Multi-dimensional Attribution: Tracking contribution value across multiple dimensions (who, what, when, how much, quality).
+
+
+
+x/brahma Engine: Mathematical engine designed for continuous attribution calculations across complex contribution spaces.
+
+
+
+Dilutive Math: Analysis of token emissions to ensure value creation exceeds dilution effects on existing holders.
+
+
+
+Gaming Resistance: Designing systems that remain fair even when participants strategically optimize their behavior.
+
+
+
+Temporal Decay: How contribution value changes over time, balancing recency with foundational importance.
+
+
+
+Statistical Representation: Techniques for converting subjective interactions into quantifiable values for fair comparison.
+
+
+
+Governance Mathematics: Voting and consensus mechanisms for collective decision-making about protocol parameters.
+
+
+
+Glossary
+
+x/brahma: 10Planet's mathematical engine designed to conduct continuous operations ensuring fair value distribution across multi-dimensional attribution spaces.
+
+
+
+Dilutive Math: Analytical frameworks examining relationships between token emissions and value dilution to ensure sustainable economics.
+
+
+
+Positive-Sum Issuances: Token emission principles where new tokens are only created when value creation demonstrably exceeds dilution effects.
+
+
+
+Attribution Matrices: Multi-dimensional data structures capturing relationships between contributors, AI systems, contribution types, and temporal factors.
+
+
+
+Rolling-Average TVL: Statistical smoothing using extended time windows (e.g., 90 days) to create stable, manipulation-resistant metrics.
+
+
+
+Quadratic Voting: Voting mechanism where vote cost scales quadratically, designed to balance stake-weighting with broad participation.
+
+
+
+Network Effects: Phenomenon where value increases disproportionately as more participants join, creating positive feedback loops.
+
+
+
+Time Decay: Mathematical approaches for representing how contribution value changes over time.
+
+
+
+Proof of Contribution: Cryptographic and mathematical proof structures verifying that value was created according to protocol rules.
+
+
+
+Gaming Resistance: System properties that make it difficult or unprofitable to manipulate attribution through strategic behavior.
+
+
+
+Join the Developer Community
+
+Building on 10Planet? Connect with other developers:
+
+
+
+Discord: Active developer community and support
+
+GitHub: @10Planet - SDKs, examples, and tools
+
+Documentation: docs.10planet.com - Complete technical docs
+
+Twitter: @10Planet - Developer updates and announcements
+
+Start Building: Get API access →
+
+
+
+
+

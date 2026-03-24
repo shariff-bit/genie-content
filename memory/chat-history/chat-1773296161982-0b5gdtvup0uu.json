@@ -1,0 +1,25 @@
+{
+  "id": "0b5gdtvup0uu",
+  "title": "for Bitplanet post we are going to post ...",
+  "createdAt": 1773296161982,
+  "updatedAt": 1773296298742,
+  "messages": [
+    {
+      "role": "user",
+      "content": "for Bitplanet post we are going to post a comic series which will explain both tech wise about bitplanet and also deliver the fun accordingly so lets keep a name for this series and give me a content for it which must not explain we are going to start this and all but just part 1 or something and dont explain the scene too in the image but some oneliner on a bit tech",
+      "timestamp": 1773296281,
+      "attachment": {
+        "filename": "pasted-image-2026-03-12T06-16-29.png",
+        "path": "knowledge/files/media/1773296276626-pasted-image-2026-03-12T06-16-29.png",
+        "type": "image/png",
+        "size": 3119985,
+        "url": "/files/media/1773296276626-pasted-image-2026-03-12T06-16-29.png"
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "**Series Name:** \"Proof of Comics\"\n\n**Part 1 Content:**\n\nState machines don't care about your feelings. They execute what you wrote, not what you meant.\n\n---\n\n**Alternative if you want it slightly more Bitplanet-specific:**\n\nProof of Comics #1\n\nYour smart contract is live the moment you deploy it. No takebacks. No customer support. Just code and consequences.",
+      "timestamp": 1773296300
+    }
+  ]
+}
